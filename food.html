@@ -353,8 +353,9 @@ const L=(t,u)=>'<a target="_blank" rel="noopener" href="'+u+'">'+t+'</a>';
 function vGuide(){
  return hdr('Why it looks like this')
  +'<div class="block"><h3>Your numbers</h3>'+ul(['<b>About 2,100 kcal a day.</b> I estimate you burn about 2,700 training 6 days. That gap is about half a kilo a week.','<b>About 140 g protein.</b> Muscle gains levelled off near 1.6 g per kg of body weight in studies. The extra helps with hunger. '+L('Morton 2018','https://doi.org/10.1136/bjsports-2017-097608'),'<b>Fibre is high, about 45 to 50 g.</b> Drink 2.5 to 3 litres of water. Gassy? Use half the beans for two weeks.'])+'</div>'
+ +'<div class="block"><h3>Belly and six-pack</h3><p>You cannot pick where fat comes off. If the loss holds, you will be about 6 to 8 kg lighter by early May. Whether all six abs show by then depends on where you start.</p></div>'
  +'<div class="block"><h3>Check once a week</h3><p class="sm dim">Weigh 3 mornings after the toilet and use the average.</p>'+ul(['<b>Down 0.3 to 0.7 kg a week:</b> change nothing.','<b>No change for 2 weeks:</b> drop the afternoon bite.','<b>Losing faster, or lifts falling 2 weeks:</b> add a banana and 20 g more dry rice.'])+'</div>'
- +'<div class="block"><h3>When you are very hungry</h3>'+ul(['Pick potatoes. Of 38 foods tested at equal calories, boiled potatoes were the most filling. '+'Eat the salad first, then the rest.','Measure oil with a spoon. One tablespoon is about 90 kcal.','Tea, black coffee, water and diet drinks are fine.','Short sleep makes the next day hungrier. Aim for 7 to 9 hours.'])+'</div>'
+ +'<div class="block"><h3>When you are very hungry</h3>'+ul(['Pick potatoes. Of 38 foods tested at equal calories, boiled potatoes were the most filling. '+L('Holt 1995','https://pubmed.ncbi.nlm.nih.gov/7498104/'),'Eat the salad first, then the rest.','Measure oil with a spoon. One tablespoon is about 90 kcal.','Tea, black coffee, water and diet drinks are fine.','Short sleep makes the next day hungrier. Aim for 7 to 9 hours.'])+'</div>'
  +'<div class="block"><h3>Swaps</h3><table><tbody><tr><td>About 200 kcal of carbs</td><td>60 g dry rice or pasta, 270 g potatoes, or 1 wrap</td></tr><tr><td>About 20 g protein</td><td>200 g skyr, 40 g dry soya, 150 g tofu, 3 eggs, or 1 scoop powder</td></tr></tbody></table></div>'
  +'<div class="block"><h3>Your prescription: read this</h3>'+ul([
   '<b>No vitamin A supplements.</b> Many multivitamins have it, and so does cod liver oil. ',
@@ -362,6 +363,8 @@ function vGuide(){
   '<b>Tell your doctor you train 6 days.</b> Some people training hard on it had raised muscle enzyme, and rare cases of muscle breakdown are reported. Severe muscle pain, weakness or dark brown urine: stop and see a doctor the same day.',
   '<b>Keep your blood tests.</b> It can raise triglycerides and affect the liver, so go easy on alcohol.',
   'Take it the way your prescription says. Many brands are meant to go with a meal that has some fat.'])+'</div>'
+ +'<div class="block"><h3>Skin and dairy</h3><p>Studies of what people eat link dairy with acne. '+L('Meta-analysis 2018','https://doi.org/10.3390/nu10081049')+' A small 6-month trial found 30 g whey a day did not make acne clearly worse. '+L('Trial 2024','https://doi.org/10.1111/1346-8138.17109')+' If you flare, try soy or pea powder.</p></div>'
+ +'<div class="block"><p class="sm dim">Food values are typical, so your packets will differ a little. Pill limits follow the European safety levels for '+L('vitamin D','https://efsa.europa.eu/en/efsajournal/pub/8145')+' and '+L('zinc','https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf')+'. The zinc limit counts food too.</p></div>'}
 
 
 function render(){const y=scrollY;$('#app').innerHTML={today:vToday,cook:vCook,shop:vShop,guide:vGuide}[ui.tab]();
